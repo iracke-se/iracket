@@ -40,3 +40,9 @@ yarn-error.log
 /scripts/scraper/__pycache__
 storage/app/private/iRacket/
 telegram_log.md
+
+# Database dumps: never commit (customer data)
+*.sql
+*.sql.gz
+*.sql.zip
+/resources/backup/
